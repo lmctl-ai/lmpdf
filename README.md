@@ -9,6 +9,13 @@ See the foundation decision and
 release engineering for supported profiles and
 verification. Interactive forms, encryption and digital signing are outside v1.
 
+## Documentation
+
+- [Quick reference](https://www.lmctl.com/tools/lmpdf/)
+- [LLM skill](https://www.lmctl.com/tools/lmpdf/skill.html)
+- [Guide](https://www.lmctl.com/tools/lmpdf/guide.html)
+- [Reference](https://www.lmctl.com/tools/lmpdf/reference.html)
+
 ## Host protocol release
 
 [Release v0.2.19](https://github.com/lmctl-ai/lmpdf/releases/tag/v0.2.19) is the
