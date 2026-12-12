@@ -2,6 +2,15 @@
 
 This is the public repository of lmpdf, a Rust lmcode host for lmscript that generates PDF documents and slide decks with the same typed calls as `lmoffice docx` and `lmoffice pptx` (Typst layout, tagged PDF/A-2b and PDF/UA-1, deterministic output). Implementation source is private (`lmctlhq/lmpdf`); this repo holds the README, docs, examples, release qualification tests, budgets and release policy.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmpdf
+depends_on: lmctl-ai/lmcode, lmctl-ai/lmctl
+dependents: lmctl-ai/lmgallery
+```
+
+
 ## Start here
 
 - Read `durable-memory/index.md` first (overview, build/test, status).
